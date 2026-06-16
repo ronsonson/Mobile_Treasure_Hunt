@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Mobile Treasure Hunt</string>
+    <string name="TreasureLocation_1">TreasureLocation_1</string>
+    <string name="Location_1_Description">Location_1_Description</string>
+    <string name="Location_1_Clue">Location_1_Clue</string>
+    <string name="Location_1_Hint">Location_1_Hint</string>
+    <string name="Location_1_Latitude">Location_1_Latitude</string>
+    <string name="Location_1_Longitude">Location_1_Longitude</string>
+
+
+    <string name="TreasureLocation_2">TreasureLocation_2</string>
+    <string name="Location_2_Description">Location_2_Description</string>
+    <string name="Location_2_Clue">Location_2_Clue</string>
+    <string name="Location_2_Hint">Location_2_Hint</string>
+    <string name="Location_2_Latitude">Location_2_Latitude</string>
+    <string name="Location_2_Longitude">Location_2_Longitude</string>
+
+    <string name="TreasureLocation_3">TreasureLocation_3</string>
+    <string name="Location_3_Description">Location_3_Description</string>
+    <string name="Location_3_Clue">Location_3_Clue</string>
+    <string name="Location_3_Hint">Location_3_Hint</string>
+    <string name="Location_3_Latitude">Location_3_Latitude</string>
+    <string name="Location_3_Longitude">Location_3_Longitude</string>
+
+
+    <string name="TreasureLocation_4">TreasureLocation_4</string>
+    <string name="Location_4_Description">Location_4_Description</string>
+    <string name="Location_4_Clue">Location_4_Clue</string>
+    <string name="Location_4_Hint">Location_4_Hint</string>
+    <string name="Location_4_Latitude">Location_4_Latitude</string>
+    <string name="Location_4_Longitude">Location_4_Longitude</string>
+</resources>
